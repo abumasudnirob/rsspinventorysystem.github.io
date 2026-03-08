@@ -1,0 +1,5 @@
+{
+  "name": "RSSP Inventory",
+  "description": "A comprehensive inventory and sales management system for Robi Customer Care outlets, featuring real-time stock tracking, profit calculation, and automated Excel reporting.",
+  "requestFramePermissions": []
+}
